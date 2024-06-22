@@ -1,4 +1,4 @@
-Hey there! At[Del Prado in San Antonio](https://www.hotfrog.com/company/1099569843777536/del-prado-law/san-antonio/law-libraries), we're here to offer you top-notch legal services that focus on criminal defense. Our team of dedicated attorneys is committed to providing personalized and strategic representation to protect your rights. With a strong track record of success, you can trust us to provide experienced and compassionate legal support right here in San Antonio. 
+Hey there! At [Del Prado in San Antonio](https://www.hotfrog.com/company/1099569843777536/del-prado-law/san-antonio/law-libraries), we're here to offer you top-notch legal services that focus on criminal defense. Our team of dedicated attorneys is committed to providing personalized and strategic representation to protect your rights. With a strong track record of success, you can trust us to provide experienced and compassionate legal support right here in San Antonio. 
 
 ![](https://delpradolaw.com/wp-content/uploads/2024/04/slide-1.jpg)
 
